@@ -1,0 +1,10 @@
+# 1.2.Q — DarienSirius / VictorBargains agent workspace
+# OTTOBOT machine, Trinity Ops project family
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Session-specific files that should not be committed
+_/.vscode/hermes-inbox/*.result
